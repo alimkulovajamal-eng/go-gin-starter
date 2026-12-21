@@ -1,2 +1,10 @@
-# go-gin-starter
-Go Gin web framework starter with REST API
+# Go Gin Starter Template
+
+A modern Go starter with Gin framework.
+
+## Getting Started
+
+```bash
+go mod tidy
+go run main.go
+```
